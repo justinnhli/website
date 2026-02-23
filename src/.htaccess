@@ -15,8 +15,8 @@ Redirect /cv /pages/curriculum-vitae.html
 Redirect /meet https://calendly.com/justinnhli/15min
 
 # redirect /oh and /office-hours to Oxy Faculty page
-Redirect /oh https://www.oxy.edu/faculty/justin-li
-Redirect /office-hours https://www.oxy.edu/faculty/justin-li
+Redirect /oh https://www.oxy.edu/academics/faculty/justin-li#office-hours
+Redirect /office-hours https://www.oxy.edu/academics/faculty/justin-li#office-hours
 
 # redirect /subitize to Subitize
 Redirect /subitize https://subitize.fly.dev
