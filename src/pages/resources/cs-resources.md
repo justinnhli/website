@@ -48,9 +48,13 @@ category: resources
 * [MIT's Missing Semester](https://missing.csail.mit.edu/)
 * [NC State's Intro to Computing Environments](http://ncsu.orgsync.com/org/e115/Online_Textbook)
 
+### Proofs
+
+* [*Book of Proof*, by Richard Hammack](https://richardhammack.github.io/BookOfProof/)
+
 ### Discrete Maths
 
-* [*An Active Introduction to Discrete Mathematics and Algorithms*, by Chuck Cusack](https://cusack.hope.edu/Notes/)
+* [*An Active Introduction to Discrete Mathematics and Algorithms*, by Chuck Cusack](https://cusack.hope.edu/Notes/) <!-- FIXME -->
 * [*Connecting Discrete Mathematics and Computer Science*, by David Liben-Nowell](https://cs.carleton.edu/faculty/dln/book/)
 * [*Foundations of Computer Science*, by Al Aho and Jeff Ullman](http://infolab.stanford.edu/~ullman/focs.html)
 
