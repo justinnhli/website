@@ -280,6 +280,14 @@ category: menu
 <table class="cv-table">
     <tr>
         <td>
+            Alex Witten, Margaret Furtner, Sumit Sagwal, <span class="cv-me">Justin Li</span>, and Natasha Sekhon.
+            <a class="cv-title" href="/files/publications/Witten2026UsingCostEffective.pdf">Using Cost Effective Remote Sensing Data, GIS, and Machine Learning to Identify Cave Localities in the Northwest Himalayas</a>.
+            Presented at the <span class="cv-venue">2026 Geological Society of America meeting (GSA)</span>.
+        </td>
+        <td>2026</td>
+    </tr>
+    <tr>
+        <td>
             <span class="cv-me">Justin Li</span>.
             <a class="cv-title" href="/files/publications/Li2017WeavingDiversityAnd.pdf">Weaving Diversity and Inclusion into CS Content</a>.
             In <span class="cv-venue">Proceedings of the 48<sup>th</sup> ACM Technical Symposium on Computer Science Education (SIGCSE)</span>.
