@@ -250,6 +250,14 @@ category: menu
 <table class="cv-table">
     <tr>
         <td>
+            <span class="cv-student"><a href="https://andyfranck.net/">Andy Franck</a></span>, <span class="cv-me">Justin Li</span>.
+            <a class="cv-title" href="/files/publications/Franck2026FastSurrogateModeling.pdf">Fast Surrogate Modeling of Excitable and Oscillatory FitzHugh-Nagumo Dynamics with Parametric Neural Operators</a>.
+            In <span class="cv-venue">Proceedings of the 5<sup>th</sup> International Workshop on Human Brain and Artificial Intelligence (HBAI)</span>.
+        </td>
+        <td>2026</td>
+    </tr>
+    <tr>
+        <td>
             <span class="cv-me">Justin Li</span>, <a href="https://scijones.github.io/">Steven Jones</a>, and <a href="https://laird.engin.umich.edu/">John E. Laird</a>
             <a class="cv-title" href="/files/publications/Li2023ARationalAnalysis.pdf">A Rational Analysis and Computational Modeling Perspective on IAM and Déjà Vu</a>.
             Commentary on <a href="https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/are-involuntary-autobiographical-memory-and-deja-vu-natural-products-of-memory-retrieval/C19E179B7806EEEE9493DA1879407694">Barzykowski and Moulin (2023), Are involuntary autobiographical memory and déjà vu natural products of memory retrieval?</a>
