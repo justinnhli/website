@@ -149,7 +149,7 @@ category: menu
 <table class="cv-table">
     <tr>
         <td>
-            <span class="cv-student">Lily Gebhart</span>, <span class="cv-me">Justin Li</span>.
+            <span class="cv-student"><a href="https://lily-gebhart.github.io/">Lily Gebhart</a></span>, <span class="cv-me">Justin Li</span>.
             <a class="cv-title" href="/files/publications/Gebhart2025ExploringIntegratedCooccurrence.pdf">Exploring Integrated Co-occurrence and Semantic Mechanisms for Long Term Memory Retrieval</a>.
             In <span class="cv-venue">Proceedings of the 23<sup>rd</sup> International Conference on Cognitive Modeling (ICCM)</span>.
         </td>
